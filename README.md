@@ -67,7 +67,7 @@ The required pretrained Ridge estimators are included in checkpoints/.
 ### 7. Experimental Results
 The repository includes saved experimental outputs in results/ and analysis_rl/results/.
 Re-running scripts may overwrite existing results. Make a copy of these directories before reproduction.
-All experiments reported in the paper use the synthetic traffic environment, not the Sathorn dataset.
+All experiments reported in the paper use the synthetic traffic environment, not the Sathorn dataset provided.
 
 
 ## Acknowledgments
